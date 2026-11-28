@@ -1,0 +1,23 @@
+:root {
+  color-scheme: dark;
+  font-family: system-ui, sans-serif;
+  background: #101513;
+  color: #eef4ee;
+}
+
+body { margin: 0; }
+main { width: min(100% - 2rem, 32rem); margin: 3rem auto; }
+h1 { font-size: clamp(1.7rem, 6vw, 2.5rem); letter-spacing: -.04em; }
+h2 { font-size: 1rem; margin-bottom: .35rem; }
+form, section, #settings { padding: 1.25rem; background: #1a221e; border: 1px solid #354239; border-radius: 1rem; margin-bottom: 1rem; }
+label { display: block; font-weight: 650; margin-bottom: .5rem; }
+.row { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; }
+.actions { margin-top: .8rem; }
+input, select, button { font: inherit; min-height: 2.7rem; padding: .35rem .65rem; border-radius: .5rem; border: 1px solid #526357; }
+input { flex: 1; min-width: 8rem; }
+button { color: #101513; background: #b6edac; font-weight: 650; cursor: pointer; }
+button:disabled, select:disabled { opacity: .55; cursor: default; }
+a { color: #b6edac; }
+#device { color: #b3c3b6; }
+#transcript, #answer { white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 0; }
+[hidden] { display: none !important; }

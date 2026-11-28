@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>G2 Voice Assistant</title>
+  </head>
+  <body>
+    <main>
+      <h1>G2 Voice Assistant</h1>
+      <form id="connection">
+        <label for="key">Pilot key</label>
+        <div class="row">
+          <input id="key" type="password" required autocomplete="off">
+          <button>Connect</button>
+        </div>
+      </form>
+      <div id="settings" hidden>
+        <label for="provider">Assistant</label>
+        <select id="provider">
+          <option value="openai">OpenAI</option>
+          <option value="copilot">Microsoft 365 Copilot</option>
+        </select>
+        <div class="row actions">
+          <button type="button" id="sign-in" hidden>Connect Microsoft</button>
+          <a id="microsoft-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Open Microsoft sign-in</a>
+          <button type="button" id="refresh">Check connection</button>
+          <button type="button" id="disconnect" hidden>Disconnect Microsoft</button>
+        </div>
+      </div>
+      <p id="status" role="status">Enter your pilot key to connect.</p>
+      <p id="device" role="status">Waiting for Even Hub.</p>
+      <section id="result" hidden aria-label="Latest answer">
+        <h2>Your question</h2>
+        <p id="transcript"></p>
+        <h2>Answer</h2>
+        <p id="answer"></p>
+        <ul id="sources"></ul>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
